@@ -1,0 +1,3 @@
+231 (2025-06-06 12:36:45) - Resultado: RTE (java)
+472 (2025-06-06 14:59:48) - Resultado: RTE (java)
+484 (2025-06-06 15:03:20) - Resultado: RTE (java)

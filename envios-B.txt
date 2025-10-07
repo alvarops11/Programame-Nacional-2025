@@ -1,0 +1,6 @@
+102 (2025-06-06 11:20:26) - Resultado: WA (java)
+116 (2025-06-06 11:28:40) - Resultado: WA (java)
+196 (2025-06-06 12:14:01) - Resultado: WA (java)
+398 (2025-06-06 14:19:44) - Resultado: WA (java)
+440 (2025-06-06 14:46:24) - Resultado: WA (java)
+453 (2025-06-06 14:51:26) - Resultado: AC (java)
